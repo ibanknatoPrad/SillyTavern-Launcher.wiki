@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img height="160" src="st-launcher.ico">
+<img height="160" src="https://github.com/ibanknatoPrad/SillyTavern-Launcher/blob/main/st-launcher.ico">
 
 <h1 align="center">SillyTavern Launcher - (STL)</h1>
 
